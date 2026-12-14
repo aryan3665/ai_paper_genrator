@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+langchain-openrouter
+python-dotenv
+pydantic
+langgraph
+streamlit
